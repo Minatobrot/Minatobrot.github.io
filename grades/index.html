@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Panum Grades — schulNetz endlich sinnvoll nutzen</title>
-    <meta name="description" content="Gratis Browser-Erweiterung für schulNetz: Notenrechner, Durchschnitte, Pluspunkte, Dark Mode und mehr. 100% lokal, 100% kostenlos, 100% Open Source.">
+    <meta name="description" content="Gratis Browser-Erweiterung für schulNetz: Notenrechner, Pluspunkte, Chancen und Risiken, Achievements, Prüfungen, Klassenkalender, Dark Mode und 7 Themes. Standardmässig lokal, kostenlos, Open Source.">
     <meta property="og:title" content="Panum Grades — schulNetz endlich sinnvoll nutzen">
     <meta property="og:description" content="Gratis Browser-Erweiterung: Notenrechner, Durchschnitte, Pluspunkte, Dark Mode für schulNetz. Alle Daten bleiben auf deinem Gerät.">
     <meta property="og:type" content="website">
@@ -25,9 +25,9 @@
     <meta name="msapplication-TileImage" content="favicon/mstile-150x150.png">
     <meta name="theme-color" content="#ece6f9" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#272041" media="(prefers-color-scheme: dark)">
-    <link rel="stylesheet" href="../assets/site.css?v=3">
-    <link rel="stylesheet" href="style.css?v=3">
-    <script src="script.js?v=3" defer></script>
+        <link rel="stylesheet" href="../assets/site.css?v=4">
+    <link rel="stylesheet" href="style.css?v=4">
+    <script src="script.js?v=4" defer></script>
 </head>
 <body>
 
@@ -39,13 +39,13 @@
             </a>
             <div class="nav-links">
                 <a href="#features">Funktionen</a>
-                <a href="#how-it-works">So funktioniert's</a>
-                <a href="#trust">Vertrauen</a>
+                <a href="#themes">Themes</a>
+                <a href="#trust">Datenschutz</a>
                 <a href="#faq">FAQ</a>
             </div>
             <div class="nav-actions">
                 <a href="https://github.com/Minatobrot/Panum-Grades" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.38c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.41-4.04-1.41a3.18 3.18 0 0 0-1.33-1.75c-1.09-.74.08-.73.08-.73a2.52 2.52 0 0 1 1.84 1.24 2.56 2.56 0 0 0 3.5 1 2.56 2.56 0 0 1 .76-1.6c-2.67-.3-5.48-1.34-5.48-5.94a4.65 4.65 0 0 1 1.24-3.22 4.32 4.32 0 0 1 .12-3.18s1.01-.32 3.3 1.23a11.42 11.42 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23a4.31 4.31 0 0 1 .12 3.18 4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.81 5.63-5.49 5.93a2.88 2.88 0 0 1 .82 2.24v3.32c0 .32.21.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.38c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.41-4.04-1.41a3.18 3.18 0 0 0-1.33-1.75c-1.09-.74.08-.73.08-.73a2.52 2.52 0 0 1 1.84 1.24 2.56 2.56 0 0 0 3.5 1 2.56 2.56 0 0 1 .76-1.6c-2.67-.3-5.48-1.34-5.48-5.94a4.650 4.650 0 0 1 1.24-3.22 4.32 4.32 0 0 1 .12-3.18s1.01-.32 3.3 1.23a11.42 11.42 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23a4.31 4.31 0 0 1 .12 3.18 4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.81 5.63-5.49 5.93a2.88 2.88 0 0 1 .82 2.24v3.32c0 .32.21.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
                     GitHub
                 </a>
                 <a href="#download" class="btn btn-primary btn-sm">Kostenlos installieren</a>
@@ -61,9 +61,10 @@
         <!-- ===== HERO ===== -->
         <section class="hero sheet">
             <div class="hero-text">
+                <p class="hero-badge"><span>Neu</span> Version 4.0: neu gebaut, 7 Themes, Achievement-Level</p>
                 <h1>schulNetz, aber endlich brauchbar.</h1>
                 <p class="hero-subtitle">
-                    Panum Grades fügt einen Notenrechner, Live-Durchschnitte, Pluspunkte, Dark Mode, Achievements und mehr direkt in deine schulNetz-Seite ein. Keine Konten, keine Kosten, standardmässig keine Server.
+                    Panum Grades setzt Notenrechner, Pluspunkte, Chancen und Risiken, Achievements, deinen Prüfungsplan und einen Klassenkalender direkt in die schulNetz-Notenseite. Dazu Dark Mode und sieben Themes. Ohne Konto, ohne Kosten.
                 </p>
                 <div class="hero-ctas">
                     <a href="#download" class="btn btn-primary btn-lg">
@@ -73,21 +74,15 @@
                     <a href="#features" class="btn btn-outline btn-lg">Was kann es?</a>
                 </div>
                 <ul class="hero-facts">
-                    <li>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                        Keine Daten verlassen dein Gerät
-                    </li>
-                    <li>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l2 2 4-4"/></svg>
-                        Funktioniert mit Chrome, Edge &amp; Firefox
-                    </li>
+                    <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Noten bleiben auf deinem Gerät</li>
+                    <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l2 2 4-4"/></svg>Chrome, Edge und Firefox</li>
                 </ul>
             </div>
             <figure class="hero-visual">
-                <img src="images/hero-screenshot.png" alt="Panum Grades läuft auf schulNetz mit Dark Mode" class="hero-screenshot" width="1040" height="715" loading="eager">
+                <img src="images/v4/hero.webp" alt="Notenseite im Schulnetz mit Panum Grades: Pluspunkte in der Tabelle, Notenrechner offen, Buttons unten rechts" class="hero-screenshot" width="1200" height="747" loading="eager">
                 <figcaption class="hero-mark hand">
                     <span class="hero-grade" aria-hidden="true">6<svg class="pen" viewBox="0 0 100 100" preserveAspectRatio="none"><path pathLength="1" d="M62 9C38 2 10 18 8 47c-2 30 22 47 48 44 26-3 40-26 35-50C87 20 68 8 44 12"/></svg></span>
-                    <span class="hero-remark">100% Gratis, 100% Lokal, Open Source</span>
+                    <span class="hero-remark">Gratis, lokal und Open Source</span>
                 </figcaption>
             </figure>
         </section>
@@ -95,257 +90,266 @@
         <!-- ===== FACTS ===== -->
         <section class="facts sheet" aria-label="Panum Grades in Zahlen">
             <dl>
-                <div class="proof-item">
-                    <dt>Tools integriert</dt>
-                    <dd class="hand">7+</dd>
-                </div>
-                <div class="proof-item">
-                    <dt>Für immer gratis</dt>
-                    <dd class="hand">0 CHF</dd>
-                </div>
-                <div class="proof-item">
-                    <dt>Standardmässig an Server gesendet</dt>
-                    <dd class="hand">0 Bytes</dd>
-                </div>
-                <div class="proof-item">
-                    <dt>Browser unterstützt</dt>
-                    <dd class="hand">3</dd>
-                </div>
+                <div class="proof-item"><dt>Werkzeuge auf der Notenseite</dt><dd class="hand">7</dd></div>
+                <div class="proof-item"><dt>Themes, je hell und dunkel</dt><dd class="hand">7 × 2</dd></div>
+                <div class="proof-item"><dt>Standardmässig an Server gesendet</dt><dd class="hand">0 Bytes</dd></div>
+                <div class="proof-item"><dt>Kostet</dt><dd class="hand">0 CHF</dd></div>
             </dl>
         </section>
 
-        <!-- ===== FEATURES ===== -->
+        <!-- ===== WERKZEUGE ===== -->
         <section id="features" class="block sheet">
             <div class="block-head">
-                <h2>Alles, was du dir von schulNetz gewünscht hast.</h2>
-                <p>Einmal installieren. Alle Tools. Direkt in deiner Notenseite.</p>
+                <h2>Sieben Buttons. Alles, was dir im Schulnetz fehlt.</h2>
+                <p>Die Buttons stehen unten rechts auf der Notenseite. Ein Klick öffnet das Panel direkt daneben.</p>
             </div>
-
-            <div class="features">
-                <article class="feature-lead">
-                    <h3>Notenrechner</h3>
-                    <p>Füge eine hypothetische Note hinzu und sieh sofort, wie sich dein Durchschnitt verändert. Plane voraus vor der nächsten Prüfung.</p>
-                    <img src="images/feature-calculator.png" alt="Notenrechner-Panel in Aktion" class="feature-img" width="800" height="900" loading="lazy">
+            <div class="tools" id="tools">
+                <article class="tool" id="tool-calculator" data-title="Notenrechner">
+                    <div class="tool-text">
+                        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/></svg><span>Notenrechner</span></h3>
+                        <p>Welche Note brauchst du in der nächsten Prüfung für deinen Wunsch-Schnitt? Und was passiert mit dem Schnitt, wenn du eine 5.5 schreibst?</p>
+                        <ul><li>Zielnote für jedes Fach, mit Gewichtung</li><li>Mehrere Probe-Noten auf einmal, neuer Schnitt und Pluspunkte sofort</li><li>Sagt ehrlich, wenn ein Ziel nicht mehr erreichbar ist</li></ul>
+                    </div>
+                    <img src="images/v4/panel-calculator.webp" alt="Panel Notenrechner" width="496" height="656" loading="lazy">
                 </article>
-
-                <ul class="feature-list">
-                    <li>
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-                        <div>
-                            <h3>Pluspunkte-Übersicht</h3>
-                            <p>Sieh alle Plus- und Minuspunkte pro Fach auf einen Blick. Fächer ausblenden oder zusammenführen nach Wunsch.</p>
-                        </div>
-                    </li>
-                    <li>
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                        <div>
-                            <h3>Noten-Simulator</h3>
-                            <p>Probiere jede beliebige Notenkombination aus und sieh das Ergebnis, bevor es passiert. «Was wäre, wenn ich eine 5 in Mathe bekomme?»</p>
-                        </div>
-                    </li>
-                    <li>
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-                        <div>
-                            <h3>Verbesserungsanalyse</h3>
-                            <p>Sieh, welche Fächer das grösste Verbesserungspotenzial haben — und wo Risiken lauern.</p>
-                        </div>
-                    </li>
-                    <li>
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
-                        <div>
-                            <h3>Achievements &amp; Gamification</h3>
-                            <p>Schalte Abzeichen für gute Ergebnisse, Serien und Fachmeisterschaft frei. Macht Noten ein bisschen spassiger.</p>
-                        </div>
-                    </li>
-                    <li>
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-                        <div>
-                            <h3>Dark Mode</h3>
-                            <p>Ein vollständiges dunkles Design für schulNetz. Angenehm für die Augen, besonders bei nächtlichen Hausaufgaben.</p>
-                        </div>
-                    </li>
-                    <li>
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
-                        <div>
-                            <h3>Inkognito-Modus</h3>
-                            <p>Verstecke deinen Namen und persönliche Infos mit einem PIN. Perfekt, wenn jemand auf deinen Bildschirm schaut.</p>
-                        </div>
-                    </li>
-                    <li>
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
-                        <div>
-                            <h3>Volle Popup-Steuerung</h3>
-                            <p>Schalte jede einzelne Funktion im Extension-Popup ein oder aus. Behalte nur, was du wirklich brauchst.</p>
-                        </div>
-                    </li>
-                </ul>
+                <article class="tool" id="tool-pluspoints" data-title="Pluspunkte">
+                    <div class="tool-text">
+                        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v8M4 9h8M13 17h7M18 4 6 20"/></svg><span>Pluspunkte</span></h3>
+                        <p>Alle Plus- und Minuspunkte, die Summe und der Gesamtschnitt. Als Button, direkt in der Notentabelle oder beides.</p>
+                        <ul><li>Fächer einzeln mitzählen oder ausblenden</li><li>Fächer verbinden, z.B. beide Teile des Schwerpunktfachs</li><li>Punkte und Schalter direkt neben jedem Fach in der Tabelle</li></ul>
+                    </div>
+                    <img src="images/v4/panel-pluspoints.webp" alt="Panel Pluspunkte" width="496" height="736" loading="lazy">
+                </article>
+                <article class="tool" id="tool-improvement" data-title="Chancen und Risiken">
+                    <div class="tool-text">
+                        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16l5-5 3 3 8-8M15 6h5v5M4 20h16"/></svg><span>Chancen und Risiken</span></h3>
+                        <p>Wo dir wenig zur nächsten halben Note fehlt und wo eine schwache Prüfung den Schnitt abrutschen lässt.</p>
+                        <ul><li>Schnellste Hebel zuerst, mit nötiger Note</li><li>Kritische Fächer mit Grenze nach unten</li><li>Fortschrittsbalken pro Fach</li></ul>
+                    </div>
+                    <img src="images/v4/panel-improvement.webp" alt="Panel Chancen und Risiken" width="496" height="636" loading="lazy">
+                </article>
+                <article class="tool" id="tool-achievements" data-title="Achievements">
+                    <div class="tool-text">
+                        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5v1a3 3 0 0 0 3 3M16 6h3v1a3 3 0 0 1-3 3M12 13v4M8.5 20h7M10 17h4v3h-4z"/></svg><span>Achievements</span></h3>
+                        <p>Über 90 Abzeichen in Bronze, Silber und Gold, für Noten, Schnitt, Fächer und fürs Benutzen der Werkzeuge. Punkte sammeln und im Level aufsteigen.</p>
+                        <ul><li>Bronze 1, Silber 3, Gold 5 Punkte, daraus dein Level</li><li>«Als Nächstes» zeigt, was am nächsten dran ist</li><li>Leise Meldung mit kurzem Glanz, wenn du eins freischaltest</li></ul>
+                    </div>
+                    <img src="images/v4/panel-achievements.webp" alt="Panel Achievements" width="616" height="736" loading="lazy">
+                </article>
+                <article class="tool" id="tool-exams" data-title="Prüfungen">
+                    <div class="tool-text">
+                        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="16" rx="2.5"/><path d="M9 5V3h6v2M8.5 13.5l2.5 2.5 4.5-5"/></svg><span>Prüfungen</span></h3>
+                        <p>Holt deinen Prüfungsplan direkt aus dem Schulnetz und zeigt nur die Prüfungen deiner Kurse.</p>
+                        <ul><li>Mit einem Klick in den Klassenkalender übernehmen</li><li>Als .ics-Datei für Google oder Apple Calendar</li><li>Ohne Klick wird nichts übernommen oder geteilt</li></ul>
+                    </div>
+                    <img src="images/v4/panel-exams.webp" alt="Panel Prüfungen" width="518" height="718" loading="lazy">
+                </article>
+                <article class="tool" id="tool-calendar" data-title="Klassenkalender">
+                    <div class="tool-text">
+                        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8.5 3v4M15.5 3v4M8 14h3M13 14h3M8 17h3"/></svg><span>Klassenkalender</span></h3>
+                        <p>Hausaufgaben und Prüfungen gemeinsam mit deiner Klasse. Freiwillig: ohne Zustimmung bleibt der Kalender nur auf deinem Gerät.</p>
+                        <ul><li>Einträge mit Verlauf und Rückgängig</li><li>Auf dem Handy per QR-Code oder Zahlencode, ohne App-Store</li><li>Als Abo in Google oder Apple Calendar, auch nur Prüfungen oder nur Hausaufgaben</li></ul>
+                    </div>
+                    <img src="images/v4/panel-calendar.webp" alt="Panel Klassenkalender" width="518" height="718" loading="lazy">
+                </article>
             </div>
         </section>
 
-        <!-- ===== BEFORE / AFTER ===== -->
-        <section class="block sheet">
+        <!-- ===== THEMES ===== -->
+        <section id="themes" class="block sheet">
             <div class="block-head">
-                <h2>schulNetz ohne vs. mit Panum Grades</h2>
+                <h2>Dein schulNetz, deine Farben.</h2>
+                <p>Sieben Themes, jedes hell und dunkel. Die ganze Seite färbt sich um, die obere Leiste bleibt farbig, dazu eine feine Grafik pro Theme. Umschalten geht über den Mond oben rechts im Schulnetz oder im Popup.</p>
             </div>
-            <div class="compare">
-                <figure class="compare-side">
-                    <figcaption>Ohne Panum</figcaption>
-                    <img src="images/before-screenshot.png" alt="schulNetz ohne Panum Grades" width="800" height="500" loading="lazy">
-                    <ul class="marks marks-bad">
-                        <li>Einfache Notentabelle, keine Analyse</li>
-                        <li>Keine Durchschnittsberechnung</li>
-                        <li>Kein Dark Mode</li>
-                        <li>Keine Möglichkeit, zukünftige Noten zu simulieren</li>
-                    </ul>
-                </figure>
-                <figure class="compare-side">
-                    <figcaption>Mit Panum Grades</figcaption>
-                    <img src="images/hero-screenshot.png" alt="schulNetz mit Panum Grades" width="1040" height="715" loading="lazy">
-                    <ul class="marks marks-good">
-                        <li>Rechner, Simulator, Pluspunkte griffbereit</li>
-                        <li>Live-Durchschnitt &amp; Verbesserungstipps</li>
-                        <li>Schöner Dark Mode</li>
-                        <li>Achievements für extra Motivation</li>
-                    </ul>
-                </figure>
-            </div>
-        </section>
-
-        <!-- ===== DARK MODE ===== -->
-        <section class="block sheet">
-            <div class="block-head">
-                <h2>Schluss mit blendend weissem schulNetz.</h2>
-                <p>Ein vollständiges dunkles Design — nicht nur ein Filter, sondern ein komplett neues Farbschema für schulNetz.</p>
-            </div>
-            <div class="dm" id="dm">
-                <p class="dm-control" hidden>
-                    <button type="button" class="dm-switch" role="switch" aria-checked="true" aria-label="Dark Mode"><span></span></button>
-                    <span class="dm-label" aria-live="polite">Mit Dark Mode</span>
-                </p>
-                <div class="dm-stage">
-                    <figure class="dm-shot dm-light">
-                        <img src="images/before-screenshot.png" alt="schulNetz im originalen hellen Design" width="800" height="500" loading="lazy">
-                        <figcaption>Originales schulNetz</figcaption>
-                    </figure>
-                    <figure class="dm-shot dm-dark">
-                        <img src="images/hero-screenshot.png" alt="schulNetz mit Panum Grades Dark Mode" width="1040" height="715" loading="lazy">
-                        <figcaption>Mit Dark Mode</figcaption>
-                    </figure>
+            <div class="themes" id="theme-gallery" data-theme="standard" data-mode="dark">
+                <div class="theme-controls" hidden>
+                    <div class="theme-chips" role="radiogroup" aria-label="Theme">
+                        <button type="button" class="theme-chip" role="radio" data-theme="standard" aria-checked="true"><i class="sw sw-standard" aria-hidden="true"></i>Schulnetz</button>
+                        <button type="button" class="theme-chip" role="radio" data-theme="black" aria-checked="false"><i class="sw sw-black" aria-hidden="true"></i>Schwarz</button>
+                        <button type="button" class="theme-chip" role="radio" data-theme="nord" aria-checked="false"><i class="sw sw-nord" aria-hidden="true"></i>Nord</button>
+                        <button type="button" class="theme-chip" role="radio" data-theme="forest" aria-checked="false"><i class="sw sw-forest" aria-hidden="true"></i>Wald</button>
+                        <button type="button" class="theme-chip" role="radio" data-theme="warm" aria-checked="false"><i class="sw sw-warm" aria-hidden="true"></i>Warm</button>
+                        <button type="button" class="theme-chip" role="radio" data-theme="ocean" aria-checked="false"><i class="sw sw-ocean" aria-hidden="true"></i>Ozean</button>
+                        <button type="button" class="theme-chip" role="radio" data-theme="rose" aria-checked="false"><i class="sw sw-rose" aria-hidden="true"></i>Rosé</button>
+                    </div>
+                    <p class="dm-control">
+                        <button type="button" class="dm-switch" role="switch" aria-checked="true" aria-label="Dunkel"><span></span></button>
+                        <span class="dm-label" aria-live="polite">Dunkel</span>
+                    </p>
                 </div>
+                <figure class="theme-stage">
+                    <img src="images/v4/theme-standard-dark.webp" alt="Schulnetz-Theme, dunkel" width="1200" height="747" loading="lazy">
+                </figure>
+                <noscript>
+                    <div class="theme-grid">
+                        <img src="images/v4/theme-standard-light.webp" alt="Schulnetz, hell" width="1200" height="747" loading="lazy">
+                        <img src="images/v4/theme-black-light.webp" alt="Schwarz, hell" width="1200" height="747" loading="lazy">
+                        <img src="images/v4/theme-nord-light.webp" alt="Nord, hell" width="1200" height="747" loading="lazy">
+                        <img src="images/v4/theme-forest-light.webp" alt="Wald, hell" width="1200" height="747" loading="lazy">
+                        <img src="images/v4/theme-warm-light.webp" alt="Warm, hell" width="1200" height="747" loading="lazy">
+                        <img src="images/v4/theme-ocean-light.webp" alt="Ozean, hell" width="1200" height="747" loading="lazy">
+                        <img src="images/v4/theme-rose-light.webp" alt="Rosé, hell" width="1200" height="747" loading="lazy">
+                    </div>
+                </noscript>
             </div>
         </section>
 
-        <!-- ===== HOW IT WORKS ===== -->
-        <section id="how-it-works" class="block sheet">
+        <!-- ===== DAZU ===== -->
+        <section class="block sheet">
             <div class="block-head">
-                <h2>In 30 Sekunden bereit.</h2>
-                <p>Keine Anmeldung. Keine Konfiguration. Einfach installieren und loslegen.</p>
+                <h2>Und die kleinen Dinge.</h2>
+                <p>Was man erst merkt, wenn man es braucht.</p>
             </div>
-            <ol class="steps">
+            <ul class="extras">
                 <li>
-                    <h3>Erweiterung installieren</h3>
-                    <p>Klicke auf «Installieren» für Chrome, Edge oder Firefox. Ein Klick genügt.</p>
+                    <img src="images/v4/theme-menu.webp" alt="Theme-Auswahl unter dem Mond im Schulnetz" width="326" height="260" loading="lazy">
+                    <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>Dark Mode in der Leiste</h3>
+                    <p>Ein Klick auf den Mond oben rechts schaltet hell und dunkel. Darüberfahren zeigt alle Themes.</p>
                 </li>
                 <li>
-                    <h3>schulNetz öffnen</h3>
-                    <p>Melde dich wie gewohnt bei schulNetz an. Panum aktiviert sich automatisch.</p>
+                    <img src="images/v4/popup-layout.webp" alt="Buttons im Popup per Drag-and-drop anordnen" width="310" height="500" loading="lazy">
+                    <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3"/></svg>Buttons anordnen</h3>
+                    <p>Im Popup ziehst du jeden Button an seinen Platz, unten in die Reihe oder rechts in die Spalte. Jeder Button lässt sich einzeln ausschalten.</p>
                 </li>
                 <li>
-                    <h3>Fertig. Tools nutzen.</h3>
-                    <p>Schwebende Buttons erscheinen auf deiner Notenseite. Klicke auf ein Tool, um es zu öffnen.</p>
-                </li>
-            </ol>
-        </section>
-
-        <!-- ===== TRUST ===== -->
-        <section id="trust" class="block sheet">
-            <div class="block-head">
-                <h2>Deine Daten. Dein Gerät. Punkt.</h2>
-                <p>Wir wollen deine Daten nicht. Wir können sie buchstäblich nicht einsehen.</p>
-            </div>
-            <ul class="trust">
-                <li>
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                    <h3>100% Lokale Speicherung</h3>
-                    <p>Alle Noten, Einstellungen und Berechnungen werden im lokalen Speicher deines Browsers gespeichert. Standardmässig verlässt nichts deinen Computer.</p>
-                    <p>Freiwillig: Wer den Klassenkalender aktiviert, teilt Kalendereinträge (Hausaufgaben, Prüfungstermine), gehashte Namen und einen Kurznamen (z.B. „Anna M.“) mit dem Klassen-Server. Noten und Login-Daten werden nie gesendet.</p>
+                    <img src="images/v4/incognito.webp" alt="PIN für den Inkognito-Modus" width="600" height="400" loading="lazy">
+                    <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>Inkognito-Modus</h3>
+                    <p>Das Auge neben deinem Namen verschleiert Noten und Namen. Zurück geht es nur mit deinem PIN. Praktisch, wenn jemand mitschaut.</p>
                 </li>
                 <li>
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                    <h3>Kein Tracking</h3>
-                    <p>Keine Analytik. Keine Cookies. Keine Telemetrie. Keine Benutzerkonten. Wir wissen nicht, wer du bist — und wollen es auch nicht.</p>
+                    <img src="images/v4/toast.webp" alt="Meldung bei einem neuen Achievement" width="340" height="155" loading="lazy">
+                    <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5v1a3 3 0 0 0 3 3M16 6h3v1a3 3 0 0 1-3 3M12 13v4M8.5 20h7M10 17h4v3h-4z"/></svg>Leise Meldungen</h3>
+                    <p>Neue Abzeichen und ab und zu ein Tipp erscheinen unten links, verschwinden von selbst und verdecken nie die Buttons.</p>
                 </li>
                 <li>
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                    <h3>Für immer gratis</h3>
-                    <p>Kein Premium-Abo. Keine Werbung. Keine «Gratis-Testphase». Panum Grades ist komplett kostenlos. War es immer, wird es immer sein.</p>
+                    <img src="images/v4/dialog-share.webp" alt="Panum Grades teilen" width="380" height="338" loading="lazy">
+                    <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="17" cy="18" r="2.5"/><path d="M8.3 10.8l6.4-3.6M8.3 13.2l6.4 3.6"/></svg>Teilen</h3>
+                    <p>Link kopieren oder per Teams, Gmail und WhatsApp schicken. Geteilt wird nur der Link zur Extension, nie deine Noten.</p>
                 </li>
-                <li>
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 18l2-2-2-2M8 6L6 8l2 2"/><path d="M14.5 4l-5 16"/></svg>
-                    <h3>Open Source</h3>
-                    <p>Jede Zeile Code ist öffentlich auf GitHub. Du kannst den Code lesen, forken, prüfen. Keine versteckten Überraschungen.</p>
+                <li class="extras-text">
+                    <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Fächer verbinden</h3>
+                    <p>Zwei Kurse zählen für die Pluspunkte als ein Fach, zum Beispiel Biologie und Chemie im Schwerpunktfach.</p>
+                    <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="8" height="11" rx="4"/><path d="M9 8a3 3 0 0 1 6 0M4 13h4M16 13h4M5 7l3 3M19 7l-3 3M5 19.5l3-2.5M19 19.5l-3-2.5"/></svg>Bug melden</h3>
+                    <p>Direkt im Popup. Deine Meldung kommt ohne Umweg an.</p>
+                    <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>Tipps</h3>
+                    <p>Beim Öffnen des Popups ab und zu ein kurzer Hinweis auf eine Funktion. Jeder nur einmal.</p>
                 </li>
             </ul>
         </section>
 
-        <!-- ===== DISCLAIMER ===== -->
+        <!-- ===== VORHER / NACHHER ===== -->
+        <section class="block sheet">
+            <div class="block-head">
+                <h2>schulNetz ohne und mit Panum Grades</h2>
+            </div>
+            <div class="compare">
+                <figure class="compare-side">
+                    <figcaption>Ohne</figcaption>
+                    <img src="images/v4/before.webp" alt="schulNetz ohne Panum Grades" width="1200" height="747" loading="lazy">
+                    <ul class="marks marks-bad">
+                        <li>Nur die Notentabelle</li>
+                        <li>Keine Pluspunkte, keine Zielnote</li>
+                        <li>Prüfungen in einer eigenen Ansicht</li>
+                        <li>Hell, immer</li>
+                    </ul>
+                </figure>
+                <figure class="compare-side">
+                    <figcaption>Mit Panum Grades</figcaption>
+                    <img src="images/v4/hero.webp" alt="schulNetz mit Panum Grades" width="1200" height="747" loading="lazy">
+                    <ul class="marks marks-good">
+                        <li>Pluspunkte und Schnitt direkt über der Tabelle</li>
+                        <li>Notenrechner, Chancen und Risiken einen Klick entfernt</li>
+                        <li>Prüfungen und Hausaufgaben im Klassenkalender</li>
+                        <li>Dark Mode und sieben Themes</li>
+                    </ul>
+                </figure>
+            </div>
+        </section>
+
+        <!-- ===== SO GEHT'S ===== -->
+        <section id="how-it-works" class="block sheet">
+            <div class="block-head">
+                <h2>In 30 Sekunden bereit.</h2>
+                <p>Keine Anmeldung, nichts einzurichten.</p>
+            </div>
+            <ol class="steps">
+                <li><h3>Erweiterung installieren</h3><p>Für Chrome, Edge oder Firefox, ein Klick im Store.</p></li>
+                <li><h3>schulNetz öffnen</h3><p>Wie gewohnt anmelden und «Noten» öffnen. Panum Grades liest die Noten, die du dort siehst.</p></li>
+                <li><h3>Buttons nutzen</h3><p>Unten rechts stehen die Buttons. Was du nicht brauchst, schaltest du im Popup aus.</p></li>
+            </ol>
+        </section>
+
+        <!-- ===== DATENSCHUTZ ===== -->
+        <section id="trust" class="block sheet">
+            <div class="block-head">
+                <h2>Deine Noten bleiben bei dir.</h2>
+                <p>Standardmässig sendet Panum Grades nichts an einen Server. Was sich mit dem freiwilligen Klassenkalender ändert, steht hier genau.</p>
+            </div>
+            <ul class="trust">
+                <li>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    <h3>Standardmässig lokal</h3>
+                    <p>Noten, Einstellungen, Berechnungen und Achievements liegen im Speicher deines Browsers. Notenrechner, Pluspunkte, Chancen und Risiken laufen komplett offline.</p>
+                </li>
+                <li>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8.5 3v4M15.5 3v4M8 14h3M13 14h3M8 17h3"/></svg>
+                    <h3>Klassenkalender nur mit Zustimmung</h3>
+                    <p>Erst wenn du ihn mit deiner Klasse teilst, gehen Kalendereinträge (Titel, Fach, Datum, Notiz), Schule und Klasse, gehashte Namen der Klassenliste und dein Kurzname (z.B. «Anna M.») an calendar.panumic.com. Noten, Login-Daten und Schulnetz-Sitzungen nie. «Meine Daten löschen» entfernt alles auf dem Server.</p>
+                </li>
+                <li>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="16" rx="2.5"/><path d="M9 5V3h6v2M8.5 13.5l2.5 2.5 4.5-5"/></svg>
+                    <h3>Prüfungen direkt vom Schulnetz</h3>
+                    <p>Den Prüfungsplan lädt die Erweiterung mit deiner bestehenden Anmeldung direkt von schul-netz.com, so wie wenn du ihn selbst öffnest. An uns geht dabei nichts.</p>
+                </li>
+                <li>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+                    <h3>Kein Tracking</h3>
+                    <p>Keine Analytik, keine Werbung, keine Konten. Nur wenn du im Popup aktiv einen Bug meldest, geht dein Text an ein Google-Formular. Die Browser-Stores zählen Installationen selbst und anonym.</p>
+                </li>
+                <li>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    <h3>Für immer gratis</h3>
+                    <p>Kein Abo, keine Premium-Version, keine Werbung.</p>
+                </li>
+                <li>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l2-2-2-2M8 6L6 8l2 2"/><path d="M14.5 4l-5 16"/></svg>
+                    <h3>Open Source</h3>
+                    <p>Der ganze Code ist auf GitHub. Jede Aussage hier lässt sich dort nachprüfen. Alle Details stehen in der <a href="privacy.html">Datenschutzerklärung</a>.</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- ===== HINWEIS ===== -->
         <section class="block sheet">
             <aside class="disclaimer">
                 <h3>Wichtiger Hinweis</h3>
-                <p>
-                    <strong>Keine offizielle Verbindung:</strong> Es besteht keine offizielle Zusammenarbeit oder Partnerschaft mit den Betreibern von schulNetz (Centerboard AG). Diese Erweiterung ist ein unabhängiges Projekt.
-                </p>
-                <p>
-                    <strong>Nutzung auf eigene Gefahr:</strong> Das Add-on wird «wie besehen» (as-is) und ohne jegliche Gewährleistung bereitgestellt. Für die Richtigkeit der angezeigten Daten — insbesondere Noten und Termine — sind weiterhin ausschliesslich die offiziellen Anzeigen im originalen schulNetz-System massgeblich.
-                </p>
+                <p><strong>Keine offizielle Verbindung:</strong> Panum Grades ist ein unabhängiges Projekt. Es besteht keine Zusammenarbeit mit den Betreibern von schulNetz (Centerboard AG), einem Kanton oder einer Schule.</p>
+                <p><strong>Ohne Gewähr:</strong> Die Erweiterung wird «wie besehen» bereitgestellt. Massgeblich für Noten, Termine und Prüfungen bleiben die offiziellen Anzeigen im schulNetz. Pluspunkte und Zielnoten sind nur informativ.</p>
             </aside>
         </section>
 
         <!-- ===== FAQ ===== -->
         <section id="faq" class="block sheet">
             <div class="block-head">
-                <h2>Häufig gestellte Fragen</h2>
+                <h2>Häufige Fragen</h2>
             </div>
             <div class="faq-list">
-                <details class="faq-item">
-                    <summary>Ist Panum Grades wirklich kostenlos?</summary>
-                    <div class="faq-answer">Ja, komplett. Es gibt keine versteckten Kosten, keine Premium-Funktionen, keine Werbung. Alles ist von Anfang an enthalten.</div>
-                </details>
-                <details class="faq-item">
-                    <summary>Sind meine Daten sicher? Wo werden sie gespeichert?</summary>
-                    <div class="faq-answer">Deine Daten verlassen nie dein Gerät. Alles wird im lokalen Speicher deines Browsers (localStorage und Browser-Extension-Storage) gespeichert. Noten, Einstellungen und Berechnungen bleiben immer lokal. Freiwillig: Wer den Klassenkalender aktiviert, teilt Kalendereinträge (Hausaufgaben, Prüfungstermine), gehashte Namen und einen Kurznamen (z.B. „Anna M.“) mit dem Klassen-Server. Noten und Login-Daten werden nie gesendet. Du kannst den Kalender jederzeit nur lokal nutzen und deine Daten auf dem Server löschen.</div>
-                </details>
-                <details class="faq-item">
-                    <summary>Welche Browser werden unterstützt?</summary>
-                    <div class="faq-answer">Google Chrome, Microsoft Edge und Mozilla Firefox. Da Edge auf Chromium basiert, funktioniert die Chrome-Web-Store-Version sowohl für Chrome als auch für Edge.</div>
-                </details>
-                <details class="faq-item">
-                    <summary>Funktioniert es auf dem Handy?</summary>
-                    <div class="faq-answer">Aktuell ist Panum Grades eine Desktop-Browser-Erweiterung. Mobile Browser-Erweiterungen sind eingeschränkt, aber Firefox auf Android kann Add-ons installieren, daher könnte es dort teilweise funktionieren.</div>
-                </details>
-                <details class="faq-item">
-                    <summary>Kann meine Schule sehen, dass ich es benutze?</summary>
-                    <div class="faq-answer">Nein. Panum Grades verändert nur, was du in deinem Browser siehst. Es sendet keine Daten an schulNetz. Für die Server der Schule sieht dein Browser ganz normal aus.</div>
-                </details>
-                <details class="faq-item">
-                    <summary>Verändert es meine echten Noten?</summary>
-                    <div class="faq-answer">Absolut nicht. Panum Grades liest nur die Noten, die schulNetz dir bereits anzeigt. Der Rechner und Simulator sind rein visuelle Werkzeuge — es wird nichts an schulNetz zurückgeschrieben.</div>
-                </details>
-                <details class="faq-item">
-                    <summary>Ist es mit schulNetz verbunden?</summary>
-                    <div class="faq-answer">Nein. Panum Grades ist ein unabhängiges Projekt. Es ist nicht mit schulNetz, Centerboard AG oder irgendeiner Schule verbunden, endorsed oder affiliiert.</div>
-                </details>
-                <details class="faq-item">
-                    <summary>Wie deinstalliere ich es?</summary>
-                    <div class="faq-answer">Rechtsklick auf das Extension-Icon in der Browser-Toolbar und «Erweiterung entfernen» wählen (Chrome/Edge) oder unter Add-ons entfernen (Firefox). Alle lokalen Daten werden beim Entfernen der Erweiterung gelöscht.</div>
-                </details>
+                <details class="faq-item"><summary>Ist Panum Grades wirklich kostenlos?</summary><div class="faq-answer">Ja. Keine versteckten Kosten, keine Premium-Funktionen, keine Werbung.</div></details>
+                <details class="faq-item"><summary>Wo werden meine Noten gespeichert?</summary><div class="faq-answer">Im Speicher deines Browsers (localStorage und Extension-Speicher). Noten verlassen dein Gerät nie, auch nicht mit dem Klassenkalender. Beim Entfernen der Erweiterung wird ihr Speicher gelöscht.</div></details>
+                <details class="faq-item"><summary>Wer sieht, was ich in den Klassenkalender eintrage?</summary><div class="faq-answer">Solange du «Nur für mich» wählst, niemand: der Kalender bleibt auf deinem Gerät. Teilst du ihn mit deiner Klasse, sehen alle aus deiner Klasse die gemeinsamen Einträge mit deinem Kurznamen. Abhaken und eigene Kurs-Prüfungen bleiben bei dir.</div></details>
+                <details class="faq-item"><summary>Funktioniert es auf dem Handy?</summary><div class="faq-answer">Die Erweiterung läuft im Desktop-Browser. Den Klassenkalender kannst du aber aufs Handy holen: im Kalender «Handy verbinden» wählen und den QR-Code scannen oder den Zahlencode eintippen. Er lässt sich auch als Abo in Google oder Apple Calendar einbinden.</div></details>
+                <details class="faq-item"><summary>Woher kommen die Prüfungen?</summary><div class="faq-answer">Aus deinem Prüfungsplan im Schulnetz. Panum Grades zeigt nur die Prüfungen der Kurse, die bei dir unter «Aktuelle Noten» stehen. In den Kalender kommt eine Prüfung erst, wenn du auf «Übernehmen» klickst.</div></details>
+                <details class="faq-item"><summary>Wie wechsle ich das Theme?</summary><div class="faq-answer">Fahre im Schulnetz über den Mond oben rechts und wähle ein Theme, oder wähle es im Popup der Erweiterung. Ein Klick auf den Mond schaltet zwischen hell und dunkel.</div></details>
+                <details class="faq-item"><summary>Wie funktionieren die Achievements?</summary><div class="faq-answer">Für Noten, Schnitt, Fächer und das Benutzen der Werkzeuge gibt es Abzeichen in Bronze (1 Punkt), Silber (3) und Gold (5). Die Punkte ergeben dein Level. Stören dich die Meldungen, schaltest du den Achievements-Button im Popup aus.</div></details>
+                <details class="faq-item"><summary>Kann meine Schule sehen, dass ich es benutze?</summary><div class="faq-answer">Panum Grades verändert nur, was du in deinem Browser siehst, und schreibt nichts ins Schulnetz. Den Prüfungsplan lädt es wie ein normaler Aufruf der Seite.</div></details>
+                <details class="faq-item"><summary>Verändert es meine echten Noten?</summary><div class="faq-answer">Nein. Panum Grades liest nur, was das Schulnetz dir anzeigt. Rechner und Probe-Noten sind reine Rechenhilfen.</div></details>
+                <details class="faq-item"><summary>Wie deinstalliere ich es?</summary><div class="faq-answer">Rechtsklick auf das Symbol der Erweiterung und «Aus Chrome entfernen» (Chrome, Edge) oder unter Add-ons entfernen (Firefox). Daten im Klassenkalender löschst du vorher mit «Meine Daten löschen».</div></details>
             </div>
         </section>
-
         <!-- ===== DOWNLOAD ===== -->
         <section id="download" class="block download sheet">
             <h2>Hol dir Panum Grades jetzt.</h2>
-            <p class="download-subtitle">Gratis. Lokal. Kein Konto nötig. Wähle einfach deinen Browser.</p>
+            <p class="download-subtitle">Gratis, ohne Konto. Wähle deinen Browser.</p>
             <div class="download-buttons">
                 <a href="https://chromewebstore.google.com/detail/schulnetz-plus/dhpaiadnjbppklggkdajmlebcfaiaobk" target="_blank" rel="noopener noreferrer" class="download-btn download-btn--chrome">
                     <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4"/></svg>
@@ -385,6 +389,7 @@
             <div class="footer-col">
                 <h4>Produkt</h4>
                 <a href="#features">Funktionen</a>
+                <a href="#themes">Themes</a>
                 <a href="#download">Download</a>
                 <a href="#faq">FAQ</a>
             </div>

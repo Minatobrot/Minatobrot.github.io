@@ -57,6 +57,57 @@ document.addEventListener('DOMContentLoaded', () => {
         toggle.addEventListener('click', () => set(toggle.getAttribute('aria-checked') !== 'true'));
     }
 
+
+    // --- Werkzeuge: Tabs statt langer Liste ---
+    const tools = document.getElementById('tools');
+    if (tools) {
+        const items = Array.from(tools.querySelectorAll('.tool'));
+        const tabs = document.createElement('div');
+        tabs.className = 'tool-tabs';
+        tabs.setAttribute('role', 'tablist');
+        const pick = (i) => items.forEach((item, j) => {
+            item.classList.toggle('is-active', i === j);
+            tabs.children[j].setAttribute('aria-selected', String(i === j));
+        });
+        items.forEach((item, i) => {
+            const tab = document.createElement('button');
+            tab.type = 'button';
+            tab.className = 'tool-tab';
+            tab.setAttribute('role', 'tab');
+            tab.innerHTML = item.querySelector('h3 svg').outerHTML;
+            tab.append(item.dataset.title);
+            tab.addEventListener('click', () => pick(i));
+            tabs.append(tab);
+        });
+        tools.prepend(tabs);
+        tools.classList.add('is-tabs');
+        pick(0);
+    }
+
+    // --- Themes: Theme und hell/dunkel wählen ---
+    const gallery = document.getElementById('theme-gallery');
+    if (gallery) {
+        const controls = gallery.querySelector('.theme-controls');
+        const img = gallery.querySelector('.theme-stage img');
+        const sw = gallery.querySelector('.dm-switch');
+        const label = gallery.querySelector('.dm-label');
+        const show = () => {
+            const theme = gallery.dataset.theme;
+            const dark = gallery.dataset.mode === 'dark';
+            const chip = gallery.querySelector('.theme-chip[data-theme="' + theme + '"]');
+            gallery.querySelectorAll('.theme-chip').forEach((c) => c.setAttribute('aria-checked', String(c === chip)));
+            sw.setAttribute('aria-checked', String(dark));
+            label.textContent = dark ? 'Dunkel' : 'Hell';
+            img.classList.add('is-loading');
+            img.onload = () => img.classList.remove('is-loading');
+            img.src = 'images/v4/theme-' + theme + '-' + (dark ? 'dark' : 'light') + '.webp';
+            img.alt = chip.textContent.trim() + ', ' + (dark ? 'dunkel' : 'hell');
+        };
+        controls.hidden = false;
+        gallery.querySelectorAll('.theme-chip').forEach((chip) => chip.addEventListener('click', () => { gallery.dataset.theme = chip.dataset.theme; show(); }));
+        sw.addEventListener('click', () => { gallery.dataset.mode = gallery.dataset.mode === 'dark' ? 'light' : 'dark'; show(); });
+    }
+
     // --- FAQ: opening one question closes the others ---
     const faqs = document.querySelectorAll('.faq-item');
     faqs.forEach(item => {
