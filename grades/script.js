@@ -100,7 +100,7 @@ document.addEventListener('DOMContentLoaded', () => {
             label.textContent = dark ? 'Dunkel' : 'Hell';
             img.classList.add('is-loading');
             img.onload = () => img.classList.remove('is-loading');
-            img.src = 'images/v4/theme-' + theme + '-' + (dark ? 'dark' : 'light') + '.webp';
+            img.src = 'images/v4/theme-' + theme + '-' + (dark ? 'dark' : 'light') + '.webp?v=2';
             img.alt = chip.textContent.trim() + ', ' + (dark ? 'dunkel' : 'hell');
         };
         controls.hidden = false;
