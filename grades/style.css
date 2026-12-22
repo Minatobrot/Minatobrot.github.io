@@ -422,6 +422,8 @@
 .theme-stage { margin: 0; }
 .theme-stage img { display: block; width: 100%; border: 1.5px solid var(--ink); border-radius: 8px; transition: opacity 0.2s ease; }
 .theme-stage img.is-loading { opacity: 0.4; }
+.theme-editor { margin-top: 28px; }
+.theme-editor figcaption { max-width: 62ch; margin-top: 12px; }
 .theme-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .extras { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem clamp(1.5rem, 3vw, 2.5rem); }
 .extras li { border-top: 2px solid var(--ink); padding-top: 1rem; }
